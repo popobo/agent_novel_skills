@@ -1,0 +1,23 @@
+{
+  "skill_name": "novel-splitter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "拆分这部小说 重生之平凡人生.txt",
+      "expected_output": "The skill should detect the chapter pattern (第X章) and split the novel into individual chapter files in a folder named '重生之平凡人生'. It should first show the detected pattern and ask for confirmation before proceeding.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "把 /home/bo/Code/novel_skills/重生之平凡人生.txt 按章节拆分成单独的文件",
+      "expected_output": "The skill should read the novel, detect that chapters use the format '第X章标题', confirm the pattern with the user, then create a folder with individual chapter files named like '001_第一章灰色斑斓.txt'",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我有一部小说想按章节分开，文件是 重生之平凡人生.txt",
+      "expected_output": "The skill should offer to detect the chapter pattern automatically, show the detected pattern, ask for confirmation, and then split the novel into chapter files.",
+      "files": []
+    }
+  ]
+}
